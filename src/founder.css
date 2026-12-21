@@ -1,0 +1,506 @@
+/* The founder's portrait and credentials share an editorial, full-width layout. */
+.founder {
+  --ink: #083d53;
+  --muted: #34495d;
+  --line: #bfccd3;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 28px 0 14px;
+  color: var(--ink);
+  background: #fcfaf8;
+}
+
+.founder::before,
+.founder::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -390px;
+  right: -300px;
+  width: 590px;
+  height: 590px;
+  border: 1px solid #79b4d178;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.founder::after {
+  top: -410px;
+  right: -342px;
+  width: 630px;
+  height: 630px;
+  border-color: #318cbb8c;
+}
+
+.founder > .container {
+  width: min(1540px, calc(100% - 152px));
+}
+
+.founder .founder-grid {
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 68px;
+}
+
+.founder .founder-portrait {
+  aspect-ratio: 542 / 642;
+  max-height: none;
+  border-radius: 8px 108px 8px 8px;
+}
+
+.founder .portrait-photo {
+  object-position: 50% 24%;
+}
+
+.portrait-flourish {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #64c3ea;
+  stroke-width: 1.2;
+  pointer-events: none;
+}
+
+.portrait-flourish .portrait-curve {
+  stroke-width: 1.8;
+}
+
+.founder .portrait-caption {
+  z-index: 2;
+  left: 34px;
+  right: 30px;
+  bottom: 30px;
+}
+
+.founder .portrait-caption > span {
+  font-size: 32px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.founder .portrait-caption > p {
+  margin-top: 0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.founder .portrait-languages {
+  gap: 9px;
+  margin-top: 14px;
+}
+
+.founder .portrait-languages span {
+  padding: 5px 16px;
+  border-color: #d0e2ec99;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.founder .founder-copy {
+  position: relative;
+  min-width: 0;
+  padding-top: 14px;
+}
+
+.founder .founder-copy::after {
+  content: "";
+  position: absolute;
+  right: -10px;
+  bottom: -37px;
+  width: 108px;
+  height: 42px;
+  background: radial-gradient(circle, #337fa6 1.5px, transparent 2px) 0 0 / 18px
+    16px;
+  pointer-events: none;
+}
+
+.founder .founder-copy > .eyebrow,
+.founder .credentials > .eyebrow {
+  display: block;
+  margin-bottom: 24px;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.7;
+  letter-spacing: 0.18em;
+}
+
+.founder .founder-copy > .eyebrow::after,
+.founder .credentials > .eyebrow::after {
+  content: "";
+  display: block;
+  width: 54px;
+  height: 3px;
+  margin-top: 18px;
+  background: #277eaa;
+}
+
+.founder .founder-copy > h2 {
+  margin-bottom: 30px;
+  font-size: clamp(40px, 3.75vw, 62px);
+  font-weight: 650;
+  line-height: 1.06;
+  letter-spacing: -0.045em;
+}
+
+.founder .founder-copy > h2 em {
+  font-size: 1.1em;
+}
+
+.founder .founder-copy > h3 {
+  margin-bottom: 0;
+  font-size: 30px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.founder .founder-copy > .founder-role {
+  margin-bottom: 22px;
+  color: var(--muted);
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.founder .founder-copy > p:not(.eyebrow):not(.founder-role) {
+  margin-bottom: 18px;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.founder .founder-copy .text-link {
+  gap: 24px;
+  margin-top: 14px;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.founder .founder-copy .text-link .icon {
+  width: 28px;
+  height: 28px;
+  color: #287eaa;
+}
+
+.founder .credentials {
+  margin-top: 38px;
+  padding-top: 20px;
+  border-color: var(--line);
+}
+
+.founder .credentials > .eyebrow {
+  margin-bottom: 14px;
+  font-size: 16px;
+}
+
+.founder .credentials > .eyebrow::after {
+  width: 48px;
+  margin-top: 14px;
+}
+
+.founder .credentials-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+}
+
+.founder .credentials-grid > div {
+  min-width: 0;
+}
+
+.founder .credentials-grid > div + div {
+  padding-left: 44px;
+  border-left: 1px solid var(--line);
+}
+
+.founder .credentials-grid strong {
+  font-size: 28px;
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.founder .credentials-grid p {
+  margin-top: 10px;
+  color: var(--ink);
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.founder .credentials-grid span {
+  margin-top: 9px;
+  color: #246e99;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.04em;
+}
+
+.founder .continued-learning {
+  margin-top: 28px;
+  border-color: var(--line);
+}
+
+.founder .continued-learning summary {
+  padding: 16px 0;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.founder .continued-learning .icon {
+  width: 26px;
+  height: 26px;
+  color: #267daa;
+}
+
+.founder .continued-learning ul {
+  padding: 8px 0 24px;
+  gap: 20px 40px;
+}
+
+.founder .continued-learning li {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+@media (max-width: 1200px) {
+  .founder > .container {
+    width: calc(100% - 64px);
+  }
+
+  .founder .founder-grid {
+    gap: 38px;
+  }
+
+  .founder .founder-copy > .eyebrow {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+
+  .founder .founder-copy > h2 {
+    font-size: 41px;
+    margin-bottom: 22px;
+  }
+
+  .founder .founder-copy > h3 {
+    font-size: 26px;
+  }
+
+  .founder .founder-copy > .founder-role {
+    font-size: 16px;
+    margin-bottom: 18px;
+  }
+
+  .founder .founder-copy > p:not(.eyebrow):not(.founder-role) {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+
+  .founder .founder-copy .text-link {
+    font-size: 16px;
+    gap: 18px;
+  }
+
+  .founder .portrait-caption {
+    left: 26px;
+    right: 24px;
+    bottom: 26px;
+  }
+
+  .founder .portrait-caption > span {
+    font-size: 28px;
+  }
+
+  .founder .portrait-caption > p {
+    font-size: 16px;
+  }
+
+  .founder .portrait-languages span {
+    padding-inline: 12px;
+    font-size: 12px;
+  }
+
+  .founder .credentials-grid > div + div {
+    padding-left: 28px;
+  }
+
+  .founder .credentials-grid strong {
+    font-size: 24px;
+  }
+
+  .founder .credentials-grid p {
+    font-size: 16px;
+  }
+
+  .founder .credentials-grid span {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 900px) {
+  .founder {
+    padding: 64px 0 35px;
+  }
+
+  .founder .founder-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .founder .founder-portrait {
+    max-width: 500px;
+    margin-inline: auto;
+  }
+
+  .founder .founder-copy {
+    padding-top: 0;
+  }
+
+  .founder .founder-copy::after {
+    content: none;
+  }
+
+  .founder .credentials {
+    margin-top: 40px;
+    padding-top: 24px;
+  }
+
+  .founder .credentials > .eyebrow {
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+
+  .founder .credentials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 0;
+  }
+
+  .founder .credentials-grid > div:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .founder .continued-learning summary {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 680px) {
+  .founder {
+    padding: 54px 0 30px;
+  }
+
+  .founder > .container {
+    width: calc(100% - 40px);
+  }
+
+  .founder .founder-portrait {
+    border-top-right-radius: 76px;
+  }
+
+  .founder .portrait-caption {
+    left: 23px;
+    right: 20px;
+    bottom: 24px;
+  }
+
+  .founder .portrait-caption > span {
+    font-size: 27px;
+  }
+
+  .founder .portrait-caption > p {
+    font-size: 15px;
+  }
+
+  .founder .portrait-languages {
+    gap: 7px;
+    margin-top: 12px;
+  }
+
+  .founder .portrait-languages span {
+    font-size: 11px;
+    padding: 5px 12px;
+  }
+
+  .founder .founder-copy > .eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+  }
+
+  .founder .founder-copy > .eyebrow::after {
+    margin-top: 14px;
+    width: 42px;
+  }
+
+  .founder .founder-copy > h2 {
+    font-size: clamp(28px, 8.7vw, 38px);
+    line-height: 1.08;
+    margin-bottom: 24px;
+  }
+
+  .founder .founder-copy > h3 {
+    font-size: 25px;
+  }
+
+  .founder .founder-copy > .founder-role {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .founder .founder-copy > p:not(.eyebrow):not(.founder-role) {
+    font-size: 15.5px;
+    line-height: 1.6;
+  }
+
+  .founder .founder-copy .text-link {
+    font-size: 15px;
+    gap: 12px;
+  }
+
+  .founder .founder-copy .text-link .icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .founder .credentials > .eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+  }
+
+  .founder .credentials-grid > div + div {
+    padding-left: 20px;
+  }
+
+  .founder .credentials-grid > div:nth-child(odd) {
+    padding-left: 0;
+  }
+
+  .founder .credentials-grid strong {
+    font-size: 20px;
+  }
+
+  .founder .credentials-grid p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .founder .credentials-grid span {
+    font-size: 16px;
+  }
+
+  .founder .continued-learning summary {
+    font-size: 14px;
+    gap: 16px;
+  }
+
+  .founder .continued-learning ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .founder .continued-learning li {
+    font-size: 14px;
+  }
+}

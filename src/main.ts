@@ -4,6 +4,9 @@ import "./challenges.css";
 import "./portraits.css";
 import "./approach.css";
 import "./solutions.css";
+import "./process.css";
+import "./founder.css";
+import "./international.css";
 
 type AnalyticsEvent = Record<string, string | number | boolean>;
 declare global {

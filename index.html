@@ -1080,12 +1080,18 @@
         </div>
       </section>
 
-      <section class="section process" id="como-trabalhamos">
+      <section
+        class="section process"
+        id="como-trabalhamos"
+        aria-labelledby="process-title"
+      >
         <div class="container">
           <div class="section-heading" data-reveal>
             <div>
               <p class="eyebrow">Como trabalhamos</p>
-              <h2>Da escuta à<br /><em>direção estratégica.</em></h2>
+              <h2 id="process-title">
+                Da escuta à<br /><em>direção estratégica.</em>
+              </h2>
             </div>
             <p>
               Um processo próximo, criterioso e orientado às decisões que a sua
@@ -1120,7 +1126,9 @@
             </li>
           </ol>
           <div class="partner-note">
-            <svg class="icon"><use href="#i-network" /></svg>
+            <svg class="icon" aria-hidden="true" focusable="false">
+              <use href="#i-network" />
+            </svg>
             <p>
               <strong>Da estratégia à implementação.</strong> Quando pertinente,
               contamos com parceria de agência especializada em marketing B2B
@@ -1137,6 +1145,21 @@
       >
         <div class="container founder-grid">
           <figure class="founder-portrait" data-reveal>
+            <svg
+              class="portrait-flourish"
+              viewBox="0 0 542 642"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                d="M35 63 54 41M51 63 70 41M67 63 86 41M83 63 102 41M99 63 118 41"
+              />
+              <path
+                class="portrait-curve"
+                d="M383 657C425 591 477 562 556 548"
+              />
+            </svg>
             <img
               class="portrait-photo"
               src="/images/daniela-garcia-retrato-960.webp"
@@ -1145,7 +1168,7 @@
                 /images/daniela-garcia-retrato-960.webp   960w,
                 /images/daniela-garcia-retrato-1280.webp 1280w
               "
-              sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1150px) 42vw, 532px"
+              sizes="(max-width: 540px) calc(100vw - 40px), (max-width: 900px) 500px, (max-width: 1692px) 40vw, 606px"
               width="960"
               height="1280"
               alt="Daniela Garcia, fundadora da Valorenz, de blazer branco e blusa azul."
@@ -1246,11 +1269,15 @@
         </div>
       </section>
 
-      <section class="section international" id="mercados">
+      <section
+        class="section international"
+        id="mercados"
+        aria-labelledby="international-title"
+      >
         <div class="container international-grid">
-          <div data-reveal>
+          <div class="international-copy" data-reveal>
             <p class="eyebrow">Do contexto local à visão global</p>
-            <h2>
+            <h2 id="international-title">
               O Brasil é um mercado<br />de possibilidades.<br /><em
                 >Conhecê-lo faz diferença.</em
               >
@@ -1273,57 +1300,22 @@
               <svg class="icon"><use href="#i-up-right" /></svg
             ></a>
           </div>
+          <figure class="international-visual" data-reveal aria-hidden="true">
+            <img
+              src="/images/globo-americas-640.webp"
+              srcset="
+                /images/globo-americas-640.webp 640w,
+                /images/globo-americas-960.webp 960w
+              "
+              sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 900px) 440px, (max-width: 1200px) 45vw, 580px"
+              width="960"
+              height="960"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
           <div class="international-panel" data-reveal>
-            <svg
-              class="globe-illustration"
-              viewBox="0 0 320 280"
-              fill="none"
-              aria-hidden="true"
-            >
-              <circle cx="160" cy="140" r="110" stroke="currentColor" />
-              <ellipse
-                cx="160"
-                cy="140"
-                rx="53"
-                ry="110"
-                stroke="currentColor"
-              />
-              <path
-                d="M50 140h220M66 84h188M66 196h188M160 30v220"
-                stroke="currentColor"
-              />
-              <ellipse
-                cx="160"
-                cy="140"
-                rx="110"
-                ry="52"
-                stroke="currentColor"
-                transform="rotate(-30 160 140)"
-                stroke-dasharray="4 6"
-              />
-              <circle
-                cx="117"
-                cy="184"
-                r="9"
-                fill="#163b58"
-                stroke="#d4eafb"
-                stroke-width="4"
-              />
-              <circle
-                cx="100"
-                cy="155"
-                r="6"
-                fill="#163b58"
-                stroke="#d4eafb"
-                stroke-width="3"
-              />
-              <path
-                d="M117 184Q190 202 235 90"
-                stroke="#163b58"
-                stroke-width="2"
-              />
-              <circle cx="235" cy="90" r="5" fill="#163b58" />
-            </svg>
             <p class="eyebrow">Conhecimento que atravessa fronteiras</p>
             <h3>Brasil &<br />América Latina.</h3>
             <p>Atendimento em português,<br />inglês e espanhol.</p>
