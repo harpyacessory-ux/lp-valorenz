@@ -50,6 +50,7 @@
             "@type": "Person",
             "@id": "https://lp-valorenz.vercel.app/#daniela",
             "name": "Daniela Garcia",
+            "image": "https://lp-valorenz.vercel.app/images/daniela-garcia-retrato-960.webp",
             "jobTitle": "Fundadora e consultora estratégica",
             "worksFor": {
               "@id": "https://lp-valorenz.vercel.app/#organization"
@@ -249,8 +250,20 @@
               ></a>
             </div>
             <a class="founder-byline" href="#daniela"
-              ><span class="byline-monogram">dg.</span
-              ><span
+              ><img
+                class="byline-portrait"
+                src="/images/daniela-garcia-avatar-160.webp"
+                srcset="
+                  /images/daniela-garcia-avatar-160.webp 160w,
+                  /images/daniela-garcia-avatar-320.webp 320w
+                "
+                sizes="52px"
+                width="160"
+                height="160"
+                alt=""
+                decoding="async"
+              />
+              <span
                 >Com <strong>Daniela Garcia</strong
                 ><small>Fundadora e consultora estratégica</small></span
               ></a
@@ -954,27 +967,45 @@
         </div>
       </section>
 
-      <section class="section founder" id="daniela">
+      <section
+        class="section founder"
+        id="daniela"
+        aria-labelledby="founder-title"
+      >
         <div class="container founder-grid">
-          <div class="founder-visual" data-reveal>
-            <div class="founder-visual-top">
-              <span>REPERTÓRIO & PERSPECTIVA</span
-              ><svg class="icon"><use href="#i-up-right" /></svg>
-            </div>
-            <div class="founder-monogram" aria-hidden="true">
-              dg<span>.</span>
-            </div>
-            <div class="founder-visual-bottom">
+          <figure class="founder-portrait" data-reveal>
+            <img
+              class="portrait-photo"
+              src="/images/daniela-garcia-retrato-960.webp"
+              srcset="
+                /images/daniela-garcia-retrato-640.webp   640w,
+                /images/daniela-garcia-retrato-960.webp   960w,
+                /images/daniela-garcia-retrato-1280.webp 1280w
+              "
+              sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1150px) 42vw, 532px"
+              width="960"
+              height="1280"
+              alt="Daniela Garcia, fundadora da Valorenz, de blazer branco e blusa azul."
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption class="portrait-caption">
               <span>Daniela Garcia</span>
-              <p>Experiência que conecta<br />mercados, pessoas e decisões.</p>
-              <div class="language-pills">
+              <p>Fundadora da Valorenz</p>
+              <div
+                class="portrait-languages"
+                role="group"
+                aria-label="Idiomas de atendimento"
+              >
                 <span>Português</span><span>English</span><span>Español</span>
               </div>
-            </div>
-          </div>
+            </figcaption>
+          </figure>
           <div class="founder-copy" data-reveal>
             <p class="eyebrow">A experiência por trás da Valorenz</p>
-            <h2>Visão estratégica.<br /><em>Repertório de verdade.</em></h2>
+            <h2 id="founder-title">
+              Visão estratégica.<br /><em>Repertório de verdade.</em>
+            </h2>
             <h3>Daniela Garcia</h3>
             <p class="founder-role">Fundadora e consultora estratégica</p>
             <p>
@@ -1278,6 +1309,25 @@
               vivendo. Vamos entender, juntos, onde a Valorenz pode agregar
               valor.
             </p>
+            <div class="contact-person">
+              <img
+                src="/images/daniela-garcia-conversa-240.webp"
+                srcset="
+                  /images/daniela-garcia-conversa-240.webp 240w,
+                  /images/daniela-garcia-conversa-480.webp 480w
+                "
+                sizes="88px"
+                width="240"
+                height="264"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <strong>Daniela Garcia</strong
+                ><span>Fundadora e consultora estratégica</span>
+              </div>
+            </div>
             <div class="contact-links">
               <a
                 href="https://wa.me/5511910819952?text=Ol%C3%A1%2C%20Daniela!%20Gostaria%20de%20conversar%20sobre%20meu%20neg%C3%B3cio%20com%20a%20Valorenz."
