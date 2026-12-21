@@ -1,16 +1,16 @@
 /* First fold follows the supplied visual reference; official artwork stays intact. */
 .hero-header,
 .hero-reference {
-  --ink: #0b3435;
-  --brand: #0b5c53;
-  --brand-hover: #063e39;
-  --muted: #3d4946;
-  --line: #b0b799;
+  --ink: #163b58;
+  --brand: #024f86;
+  --brand-hover: #063e66;
+  --muted: #52697b;
+  --line: #b7cfdf;
   color: var(--ink);
 }
 
 .hero-header {
-  background: #faf7f1f5;
+  background: #f7fafcf5;
   border-bottom-color: transparent;
 }
 
@@ -39,15 +39,15 @@
 
 .hero-header .header-cta,
 .hero-reference .hero-actions .button {
-  border: 1px solid #11594f;
+  border: 1px solid #075283;
   border-radius: 7px;
-  background: linear-gradient(160deg, #09665a 0%, #08453f 100%);
+  background: linear-gradient(160deg, #09679b 0%, #024c7d 100%);
   box-shadow: inset 0 1px 0 #ffffff14;
 }
 
 .hero-header .header-cta:hover,
 .hero-reference .hero-actions .button:hover {
-  background: linear-gradient(160deg, #0b7164 0%, #073b35 100%);
+  background: linear-gradient(160deg, #0c74aa 0%, #063e66 100%);
 }
 
 .hero-header .header-cta {
@@ -62,7 +62,7 @@
   position: relative;
   padding-top: 48px;
   background:
-    radial-gradient(ellipse at 68% 52%, #e2e4cc35 0%, transparent 48%), #faf7f1;
+    radial-gradient(ellipse at 68% 52%, #d2e5f435 0%, transparent 48%), #f7fafc;
   overflow: hidden;
 }
 
@@ -76,6 +76,7 @@
 }
 
 .hero-reference .hero-grid {
+  position: relative;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 26px;
   padding-bottom: 24px;
@@ -101,11 +102,11 @@
   flex: 1;
   min-width: 32px;
   margin-left: 10px;
-  background: #a9b483;
+  background: #9fbfd6;
 }
 
 .hero-reference .status-dot {
-  background: #738b44;
+  background: #2478a8;
   box-shadow: none;
   width: 9px;
   height: 9px;
@@ -119,7 +120,7 @@
 }
 
 .hero-reference h1 em {
-  color: #6e8343;
+  color: #1b6d9e;
   font-size: 1.08em;
   letter-spacing: -0.04em;
   line-height: 0.85;
@@ -130,7 +131,7 @@
   font-size: 20px;
   line-height: 1.42;
   margin-top: 31px;
-  color: #34413f;
+  color: #435d72;
 }
 
 .hero-reference .hero-actions {
@@ -168,7 +169,7 @@
 .hero-reference .founder-byline small {
   font-size: 13px;
   line-height: 1.7;
-  color: #4b514b;
+  color: #52697b;
 }
 
 .hero-reference .byline-monogram {
@@ -176,7 +177,7 @@
   height: 48px;
   font-size: 26px;
   border: none;
-  background: #e5e8d4;
+  background: #e4eff7;
 }
 
 .hero-reference .hero-art {
@@ -210,12 +211,12 @@
   gap: 0;
   padding-top: 22px;
   padding-bottom: 37px;
-  border-top: 1px solid #adb598;
+  border-top: 1px solid #adc8da;
 }
 
 .hero-reference .trust-strip > div {
   justify-content: center;
-  border-left: 1px solid #adb598;
+  border-left: 1px solid #adc8da;
   min-height: 47px;
   padding-left: 0;
   gap: 18px;
@@ -248,6 +249,118 @@
   width: 40px;
   height: 40px;
   stroke-width: 0.9;
+}
+
+/* Animate the decorative layers while the message and diagram labels stay still. */
+.hero-reference .orbit-motion {
+  transform-box: view-box;
+  transform-origin: 360px 315px;
+}
+
+.hero-reference .orbit-shell-motion {
+  animation: orbit-shell-drift 24s ease-in-out infinite;
+}
+
+.hero-reference .orbit-fold-motion {
+  animation: orbit-fold-drift 30s ease-in-out infinite;
+}
+
+.hero-reference .orbit-sweep-motion {
+  animation: orbit-revolve 72s linear infinite reverse;
+}
+
+.hero-reference .orbit-halo-motion {
+  animation: orbit-halo-breathe 12s ease-in-out infinite;
+}
+
+.hero-reference .orbit-tracer-motion {
+  animation: orbit-revolve 28s linear infinite;
+}
+
+.hero-reference[data-motion-paused="true"] .orbit-motion {
+  animation-play-state: paused;
+}
+
+.hero-motion-toggle {
+  position: absolute;
+  right: 4px;
+  bottom: 22px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 11px;
+  border: 1px solid #aacbdf80;
+  border-radius: 30px;
+  background: #f7fafce6;
+  color: #426582;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.hero-motion-toggle:hover {
+  border-color: #669abe;
+  background: #eaf4fb;
+}
+
+.hero-motion-toggle svg {
+  width: 13px;
+  height: 13px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.hero-motion-toggle .motion-play,
+.hero-motion-toggle[data-paused="true"] .motion-pause {
+  display: none;
+}
+
+.hero-motion-toggle[data-paused="true"] .motion-play {
+  display: block;
+}
+
+@keyframes orbit-shell-drift {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate(-6px, 6px) rotate(8deg);
+  }
+}
+
+@keyframes orbit-fold-drift {
+  0%,
+  100% {
+    transform: rotate(5deg);
+  }
+  50% {
+    transform: translate(4px, -5px) rotate(-10deg);
+  }
+}
+
+@keyframes orbit-revolve {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-halo-breathe {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
 }
 
 @media (max-width: 1200px) {
@@ -396,7 +509,7 @@
     border-radius: 5px;
   }
   .hero-header .mobile-nav {
-    background: #faf7f1;
+    background: #f7fafc;
   }
   .hero-reference {
     padding-top: 35px;
@@ -454,6 +567,11 @@
     min-height: 0;
     aspect-ratio: 720 / 625;
   }
+  .hero-motion-toggle {
+    right: 0;
+    bottom: 8px;
+    font-size: 9px;
+  }
   .hero-reference .strategy-orbit {
     position: absolute;
     inset: 0;
@@ -489,7 +607,7 @@
   }
   .hero-reference .trust-strip .trust-international {
     grid-column: 1 / -1;
-    border-top: 1px solid #cbd0b8;
+    border-top: 1px solid #cbdde9;
     border-left: 0;
     margin-top: 18px;
     padding-top: 18px;
@@ -542,6 +660,12 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .hero-reference .orbit-motion {
+    animation: none;
+  }
+  .hero-motion-toggle {
+    display: none;
+  }
   .hero-header .button,
   .hero-reference .button {
     transition: none;

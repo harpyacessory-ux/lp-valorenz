@@ -35,7 +35,7 @@ O formulário valida os campos e prepara uma mensagem para o WhatsApp. **O visit
 
 O logotipo oficial fornecido está em `public/brand/valorenz-logo.png`, preservado sem alterações. Cabeçalho, rodapé, política de privacidade, diagrama, favicon e imagem de compartilhamento utilizam essa identidade. A paleta parte do azul `#024F86` do arquivo, com fundos em azul-claro e branco. As janelas SVG enquadram as margens transparentes do original sem distorcer a marca.
 
-A primeira dobra segue a referência visual enviada: fundo marfim, verde-petróleo, detalhes oliva e diagrama com camadas translúcidas. O logotipo oficial permanece azul. Os estilos desse trecho estão em `src/hero.css`.
+A primeira dobra segue a composição da referência visual enviada, com fundo claro e tons de azul alinhados ao logotipo oficial. O diagrama possui camadas translúcidas em movimento e um ponto que percorre a órbita; textos e logo permanecem estáticos. O visitante pode pausar a animação. O movimento respeita `prefers-reduced-motion` e pausa quando o trecho sai da tela ou a aba fica oculta. Os estilos estão em `src/hero.css`.
 
 A fotografia da fundadora ainda não foi fornecida; o bloco de Daniela usa um monograma editorial. Não há foto fictícia nem imagem de banco apresentada como sendo dela.
 
