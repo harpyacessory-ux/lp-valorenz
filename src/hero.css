@@ -1,0 +1,549 @@
+/* First fold follows the supplied visual reference; official artwork stays intact. */
+.hero-header,
+.hero-reference {
+  --ink: #0b3435;
+  --brand: #0b5c53;
+  --brand-hover: #063e39;
+  --muted: #3d4946;
+  --line: #b0b799;
+  color: var(--ink);
+}
+
+.hero-header {
+  background: #faf7f1f5;
+  border-bottom-color: transparent;
+}
+
+.hero-header .container,
+.hero-reference .container {
+  width: min(1340px, calc(100% - 96px));
+}
+
+.hero-header .header-inner {
+  height: 72px;
+}
+
+.hero-header .brand-logo {
+  width: 205px;
+  height: 41px;
+}
+
+.hero-header .desktop-nav {
+  gap: 44px;
+  margin-right: 18px;
+}
+
+.hero-header .desktop-nav a {
+  font-size: 14px;
+}
+
+.hero-header .header-cta,
+.hero-reference .hero-actions .button {
+  border: 1px solid #11594f;
+  border-radius: 7px;
+  background: linear-gradient(160deg, #09665a 0%, #08453f 100%);
+  box-shadow: inset 0 1px 0 #ffffff14;
+}
+
+.hero-header .header-cta:hover,
+.hero-reference .hero-actions .button:hover {
+  background: linear-gradient(160deg, #0b7164 0%, #073b35 100%);
+}
+
+.hero-header .header-cta {
+  font-size: 14px;
+  min-height: 42px;
+  padding: 10px 17px;
+  gap: 22px;
+}
+
+.hero-reference {
+  isolation: isolate;
+  position: relative;
+  padding-top: 48px;
+  background:
+    radial-gradient(ellipse at 68% 52%, #e2e4cc35 0%, transparent 48%), #faf7f1;
+  overflow: hidden;
+}
+
+.hero-ribbons {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: calc(100% - 60px);
+  pointer-events: none;
+}
+
+.hero-reference .hero-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 26px;
+  padding-bottom: 24px;
+  align-items: stretch;
+}
+
+.hero-reference .hero-copy {
+  z-index: 2;
+  position: relative;
+}
+
+.hero-reference .hero-copy > .eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.13em;
+  gap: 14px;
+  margin-bottom: 27px;
+  white-space: nowrap;
+}
+
+.hero-reference .hero-copy > .eyebrow::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  min-width: 32px;
+  margin-left: 10px;
+  background: #a9b483;
+}
+
+.hero-reference .status-dot {
+  background: #738b44;
+  box-shadow: none;
+  width: 9px;
+  height: 9px;
+}
+
+.hero-reference h1 {
+  font-size: clamp(56px, 6.1vw, 90px);
+  line-height: 0.92;
+  font-weight: 500;
+  letter-spacing: -0.065em;
+}
+
+.hero-reference h1 em {
+  color: #6e8343;
+  font-size: 1.08em;
+  letter-spacing: -0.04em;
+  line-height: 0.85;
+}
+
+.hero-reference .hero-description {
+  max-width: 575px;
+  font-size: 20px;
+  line-height: 1.42;
+  margin-top: 31px;
+  color: #34413f;
+}
+
+.hero-reference .hero-actions {
+  margin-top: 32px;
+  gap: 29px;
+  flex-wrap: nowrap;
+}
+
+.hero-reference .hero-actions .button {
+  min-height: 54px;
+  padding: 15px 25px;
+  font-size: 15px;
+  gap: 25px;
+  white-space: nowrap;
+}
+
+.hero-reference .hero-actions .button .icon {
+  width: 21px;
+  height: 21px;
+}
+
+.hero-reference .hero-actions > .text-link {
+  font-size: 15px;
+  gap: 18px;
+  white-space: nowrap;
+}
+
+.hero-reference .founder-byline {
+  gap: 22px;
+  margin-top: 30px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.hero-reference .founder-byline small {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #4b514b;
+}
+
+.hero-reference .byline-monogram {
+  width: 48px;
+  height: 48px;
+  font-size: 26px;
+  border: none;
+  background: #e5e8d4;
+}
+
+.hero-reference .hero-art {
+  align-self: stretch;
+  display: block;
+  background: none;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  pointer-events: none;
+}
+
+.hero-reference .strategy-orbit {
+  position: absolute;
+  top: 49%;
+  left: 46%;
+  transform: translate(-50%, -50%);
+  width: calc(100% + 84px);
+  max-width: 760px;
+  max-height: none;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+}
+
+.hero-reference .trust-strip {
+  position: relative;
+  grid-template-columns: 1.25fr 0.66fr 1.25fr;
+  gap: 0;
+  padding-top: 22px;
+  padding-bottom: 37px;
+  border-top: 1px solid #adb598;
+}
+
+.hero-reference .trust-strip > div {
+  justify-content: center;
+  border-left: 1px solid #adb598;
+  min-height: 47px;
+  padding-left: 0;
+  gap: 18px;
+}
+
+.hero-reference .trust-strip > div:first-child {
+  border-left: none;
+}
+
+.hero-reference .trust-strip > div > strong {
+  font-size: 42px;
+  letter-spacing: -0.05em;
+}
+
+.hero-reference .trust-strip > div > strong > span {
+  font-size: 27px;
+  color: var(--ink);
+}
+
+.hero-reference .trust-strip > div > span {
+  font-size: 17px;
+  line-height: 1.3;
+}
+
+.hero-reference .trust-strip > div > span strong {
+  font-weight: 500;
+}
+
+.hero-reference .trust-strip .icon {
+  width: 40px;
+  height: 40px;
+  stroke-width: 0.9;
+}
+
+@media (max-width: 1200px) {
+  .hero-header .container,
+  .hero-reference .container {
+    width: calc(100% - 64px);
+  }
+  .hero-header .desktop-nav {
+    gap: 24px;
+  }
+  .hero-header .desktop-nav a {
+    font-size: 12px;
+  }
+  .hero-reference {
+    padding-top: 42px;
+  }
+  .hero-reference h1 {
+    font-size: clamp(52px, 6.4vw, 76px);
+  }
+  .hero-reference .hero-copy > .eyebrow {
+    font-size: 9px;
+    gap: 10px;
+  }
+  .hero-reference .hero-copy > .eyebrow::after {
+    min-width: 20px;
+    margin-left: 0;
+  }
+  .hero-reference .hero-description {
+    font-size: 16px;
+    max-width: 500px;
+  }
+  .hero-reference .hero-actions {
+    gap: 22px;
+  }
+  .hero-reference .hero-actions .button {
+    font-size: 11px;
+    padding: 14px 17px;
+    gap: 15px;
+    min-height: 50px;
+  }
+  .hero-reference .hero-actions > .text-link {
+    font-size: 11px;
+    gap: 12px;
+  }
+  .hero-reference .founder-byline {
+    font-size: 13px;
+    gap: 16px;
+  }
+  .hero-reference .founder-byline small {
+    font-size: 11px;
+  }
+  .hero-reference .trust-strip > div > span {
+    font-size: 14px;
+  }
+  .hero-reference .trust-strip > div > strong {
+    font-size: 37px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-header .brand-logo {
+    width: 190px;
+    height: 38px;
+  }
+  .hero-header .header-cta {
+    font-size: 12px;
+  }
+  .hero-reference .hero-grid {
+    grid-template-columns: 1.1fr 1fr;
+    gap: 14px;
+  }
+  .hero-reference h1 {
+    font-size: clamp(43px, 6.3vw, 57px);
+  }
+  .hero-reference .hero-copy > .eyebrow {
+    font-size: 7px;
+    gap: 8px;
+    letter-spacing: 0.1em;
+    margin-bottom: 23px;
+  }
+  .hero-reference .hero-copy > .eyebrow::after {
+    display: none;
+  }
+  .hero-reference .status-dot {
+    width: 6px;
+    height: 6px;
+  }
+  .hero-reference .hero-description {
+    font-size: 14px;
+    margin-top: 26px;
+  }
+  .hero-reference .hero-actions {
+    flex-wrap: wrap;
+    gap: 20px;
+    flex-direction: row;
+    align-items: center;
+  }
+  .hero-reference .strategy-orbit {
+    width: calc(100% + 55px);
+    left: 50%;
+  }
+  .hero-reference .founder-byline {
+    margin-top: 26px;
+    font-size: 12px;
+  }
+  .hero-reference .founder-byline small {
+    font-size: 10px;
+  }
+  .hero-reference .byline-monogram {
+    width: 41px;
+    height: 41px;
+    font-size: 23px;
+  }
+  .hero-reference .trust-strip > div {
+    gap: 12px;
+  }
+  .hero-reference .trust-strip > div > span {
+    font-size: 11px;
+  }
+  .hero-reference .trust-strip > div > strong {
+    font-size: 32px;
+  }
+  .hero-reference .trust-strip .icon {
+    width: 29px;
+    height: 29px;
+  }
+}
+
+@media (max-width: 680px) {
+  .hero-header .container,
+  .hero-reference .container {
+    width: calc(100% - 40px);
+  }
+  .hero-header .header-inner {
+    height: 70px;
+  }
+  .hero-header .brand-logo {
+    width: 150px;
+    height: 30px;
+  }
+  .hero-header .header-cta {
+    font-size: 9px;
+    padding: 9px 11px;
+    gap: 10px;
+    min-height: 38px;
+    border-radius: 5px;
+  }
+  .hero-header .mobile-nav {
+    background: #faf7f1;
+  }
+  .hero-reference {
+    padding-top: 35px;
+  }
+  .hero-reference .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding-bottom: 5px;
+  }
+  .hero-reference .hero-copy > .eyebrow {
+    font-size: 7.5px;
+    letter-spacing: 0.1em;
+    margin-bottom: 25px;
+    gap: 9px;
+  }
+  .hero-reference h1 {
+    font-size: clamp(42px, 11.6vw, 67px);
+    line-height: 1.01;
+  }
+  .hero-reference .hero-description {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-top: 23px;
+    max-width: 490px;
+  }
+  .hero-reference .hero-actions {
+    margin-top: 25px;
+    gap: 21px;
+  }
+  .hero-reference .hero-actions .button {
+    font-size: 11px;
+    min-height: 49px;
+    gap: 17px;
+    padding: 13px 16px;
+  }
+  .hero-reference .hero-actions > .text-link {
+    font-size: 11px;
+    gap: 13px;
+  }
+  .hero-reference .founder-byline {
+    font-size: 12px;
+    margin-top: 25px;
+    gap: 13px;
+  }
+  .hero-reference .founder-byline small {
+    font-size: 10px;
+  }
+  .hero-reference .byline-monogram {
+    width: 42px;
+    height: 42px;
+  }
+  .hero-reference .hero-art {
+    width: calc(100% + 32px);
+    margin: 7px -16px 0;
+    min-height: 0;
+    aspect-ratio: 720 / 625;
+  }
+  .hero-reference .strategy-orbit {
+    position: absolute;
+    inset: 0;
+    transform: none;
+    width: 100%;
+    max-width: none;
+    height: auto;
+  }
+  .hero-ribbons {
+    opacity: 0.6;
+  }
+  .hero-reference .trust-strip {
+    grid-template-columns: 1.6fr 0.7fr;
+    gap: 0;
+    padding-top: 20px;
+    padding-bottom: 25px;
+  }
+  .hero-reference .trust-strip > div {
+    min-height: 37px;
+    gap: 12px;
+  }
+  .hero-reference .trust-strip > div > strong {
+    font-size: 32px;
+  }
+  .hero-reference .trust-strip > div > strong > span {
+    font-size: 21px;
+  }
+  .hero-reference .trust-strip > div > span {
+    font-size: 12px;
+  }
+  .hero-reference .trust-strip .trust-experience {
+    justify-content: flex-start;
+  }
+  .hero-reference .trust-strip .trust-international {
+    grid-column: 1 / -1;
+    border-top: 1px solid #cbd0b8;
+    border-left: 0;
+    margin-top: 18px;
+    padding-top: 18px;
+    justify-content: flex-start;
+    gap: 14px;
+  }
+  .hero-reference .trust-strip .trust-international > span {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .hero-reference .trust-strip .trust-international br {
+    display: block;
+  }
+  .hero-reference .trust-strip .trust-international .icon {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-header .container,
+  .hero-reference .container {
+    width: calc(100% - 32px);
+  }
+  .hero-header .brand-logo {
+    width: 130px;
+    height: 26px;
+  }
+  .hero-header .header-cta {
+    font-size: 8px;
+    padding-inline: 9px;
+    gap: 6px;
+  }
+  .hero-reference .hero-copy > .eyebrow {
+    font-size: 6.6px;
+    gap: 8px;
+  }
+  .hero-reference h1 {
+    font-size: 40px;
+  }
+  .hero-reference .hero-description {
+    font-size: 14px;
+  }
+  .hero-reference .hero-actions .button {
+    font-size: 10px;
+  }
+  .hero-reference .trust-strip > div > span {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-header .button,
+  .hero-reference .button {
+    transition: none;
+  }
+}

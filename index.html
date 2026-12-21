@@ -118,7 +118,7 @@
       </symbol>
     </svg>
 
-    <header class="site-header" id="inicio">
+    <header class="site-header hero-header" id="inicio">
       <div class="container header-inner">
         <a class="brand" href="#inicio" aria-label="Valorenz, início">
           <svg
@@ -161,14 +161,73 @@
     </header>
 
     <main id="conteudo">
-      <section class="hero section-light">
+      <section class="hero hero-reference" aria-labelledby="hero-title">
+        <svg
+          class="hero-ribbons"
+          viewBox="0 0 1888 760"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <defs>
+            <linearGradient
+              id="ribbon-right"
+              x1=".12"
+              y1=".85"
+              x2=".95"
+              y2=".18"
+              gradientUnits="objectBoundingBox"
+            >
+              <stop stop-color="#a2af70" stop-opacity=".46" />
+              <stop offset=".48" stop-color="#c9cea9" stop-opacity=".19" />
+              <stop offset="1" stop-color="#f7f4eb" stop-opacity=".06" />
+            </linearGradient>
+            <linearGradient id="ribbon-left" x1="0" y1="0" x2=".8" y2="1">
+              <stop stop-color="#afb989" stop-opacity=".3" />
+              <stop offset="1" stop-color="#fbf8f2" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="ribbon-edge" x1="0" y1="1" x2="1" y2="0">
+              <stop stop-color="#81934f" stop-opacity=".72" />
+              <stop offset=".65" stop-color="#b1bb8a" stop-opacity=".32" />
+              <stop offset="1" stop-color="#e3e4d2" stop-opacity=".2" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M0 470C132 483 225 568 303 670C167 646 53 649 0 690Z"
+            fill="url(#ribbon-left)"
+          />
+          <path
+            d="M1032 685C1439 692 1716 588 1888 330V482C1661 655 1393 687 1032 685Z"
+            fill="url(#ribbon-right)"
+          />
+          <path
+            d="M1032 685C1439 692 1716 588 1888 330"
+            fill="none"
+            stroke="url(#ribbon-edge)"
+            stroke-width=".8"
+          />
+          <path
+            d="M1032 685C1393 687 1661 655 1888 482"
+            fill="none"
+            stroke="#adb681"
+            stroke-opacity=".45"
+            stroke-width=".7"
+          />
+          <path
+            d="M846 688C896 401 1120 113 1542 12C1686-22 1794-46 1888-52"
+            fill="none"
+            stroke="#939e69"
+            stroke-opacity=".55"
+            stroke-width=".65"
+          />
+        </svg>
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="eyebrow">
-              <span class="status-dot"></span> Estratégia & inteligência de
-              mercado B2B
+              <span class="status-dot"></span
+              ><span>Estratégia & inteligência de mercado B2B</span>
             </p>
-            <h1>
+            <h1 id="hero-title">
               Clareza para<br />decidir. Estratégia<br />para <em>crescer.</em>
             </h1>
             <p class="hero-description">
@@ -190,135 +249,240 @@
               ><span
                 >Com <strong>Daniela Garcia</strong
                 ><small>Fundadora e consultora estratégica</small></span
-              ><svg class="icon"><use href="#i-up-right" /></svg
-            ></a>
+              ></a
+            >
           </div>
           <div
             class="hero-art"
             role="img"
-            aria-label="Mercado, marketing, vendas, relacionamento e dados conectados em uma visão estratégica do negócio"
+            aria-label="Visão integrada: mercado, marketing, vendas, relacionamento e dados conectados à Valorenz"
           >
-            <div class="art-label">
-              <span>VISÃO INTEGRADA</span><span>01 — 05</span>
-            </div>
             <svg
               class="strategy-orbit"
-              viewBox="0 0 520 480"
+              viewBox="0 0 720 660"
               aria-hidden="true"
+              focusable="false"
             >
               <defs>
-                <pattern
-                  id="dot-grid"
-                  width="22"
-                  height="22"
-                  patternUnits="userSpaceOnUse"
+                <radialGradient id="orbit-halo" cx=".5" cy=".57" r=".5">
+                  <stop stop-color="#a3b16e" stop-opacity=".32" />
+                  <stop offset=".65" stop-color="#b8c28e" stop-opacity=".18" />
+                  <stop offset="1" stop-color="#e9eadb" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient
+                  id="orbit-shell"
+                  x1=".08"
+                  y1=".08"
+                  x2=".83"
+                  y2=".94"
                 >
-                  <circle cx="1" cy="1" r="1" fill="#537b99" opacity=".18" />
-                </pattern>
+                  <stop stop-color="#d1d2bf" stop-opacity=".6" />
+                  <stop offset=".29" stop-color="#fffdf6" stop-opacity=".74" />
+                  <stop offset=".68" stop-color="#e3e4ce" stop-opacity=".34" />
+                  <stop offset="1" stop-color="#d9ddc3" stop-opacity=".68" />
+                </linearGradient>
+                <linearGradient
+                  id="orbit-fold"
+                  x1=".2"
+                  y1=".8"
+                  x2=".85"
+                  y2=".15"
+                >
+                  <stop stop-color="#a5b16e" stop-opacity=".17" />
+                  <stop offset=".47" stop-color="#fdfbf5" stop-opacity=".05" />
+                  <stop offset="1" stop-color="#fffffa" stop-opacity=".63" />
+                </linearGradient>
+                <linearGradient
+                  id="orbit-sweep"
+                  x1=".1"
+                  y1=".65"
+                  x2=".95"
+                  y2=".35"
+                >
+                  <stop stop-color="#a1ac71" stop-opacity=".2" />
+                  <stop offset=".48" stop-color="#fbf9f0" stop-opacity=".2" />
+                  <stop offset="1" stop-color="#c5cc9c" stop-opacity=".26" />
+                </linearGradient>
+                <radialGradient id="orbit-mesh" cx=".49" cy=".55" r=".66">
+                  <stop stop-color="#e7ebc6" stop-opacity=".85" />
+                  <stop offset=".55" stop-color="#b8c686" stop-opacity=".5" />
+                  <stop offset="1" stop-color="#c9d09e" stop-opacity=".35" />
+                </radialGradient>
+                <linearGradient id="orbit-facet" x1="0" y1="0" x2="1" y2="1">
+                  <stop stop-color="#f6f8e6" stop-opacity=".6" />
+                  <stop offset="1" stop-color="#a4b16d" stop-opacity=".35" />
+                </linearGradient>
+                <radialGradient id="orbit-core" cx=".32" cy=".2" r=".9">
+                  <stop stop-color="#ffffff" />
+                  <stop offset=".7" stop-color="#f8f8eb" />
+                  <stop offset="1" stop-color="#d6dfbd" />
+                </radialGradient>
+                <filter
+                  id="orbit-shadow"
+                  x="-60%"
+                  y="-50%"
+                  width="220%"
+                  height="240%"
+                >
+                  <feDropShadow
+                    dx="0"
+                    dy="18"
+                    stdDeviation="18"
+                    flood-color="#6d8044"
+                    flood-opacity=".3"
+                  />
+                </filter>
               </defs>
-              <rect width="520" height="480" fill="url(#dot-grid)" />
-              <circle
-                class="orbit-outer"
-                cx="260"
-                cy="240"
-                r="175"
-                fill="none"
-                stroke="#729ab8"
+              <ellipse
+                cx="360"
+                cy="367"
+                rx="340"
+                ry="287"
+                fill="url(#orbit-halo)"
+              />
+              <ellipse
+                cx="320"
+                cy="315"
+                rx="330"
+                ry="276"
+                transform="rotate(-26 320 315)"
+                fill="url(#orbit-shell)"
+                stroke="#ffffff"
+                stroke-opacity=".8"
                 stroke-width="1"
               />
-              <circle
-                cx="260"
-                cy="240"
-                r="126"
-                fill="none"
-                stroke="#a7c3d8"
-                stroke-width="1"
-                stroke-dasharray="3 8"
+              <ellipse
+                cx="360"
+                cy="315"
+                rx="260"
+                ry="290"
+                transform="rotate(-17 360 315)"
+                fill="url(#orbit-fold)"
+                stroke="#c7cab2"
+                stroke-opacity=".7"
+                stroke-width=".75"
               />
-              <circle
-                cx="260"
-                cy="240"
-                r="76"
-                fill="none"
-                stroke="#a7c3d8"
-                stroke-width="1"
+              <ellipse
+                cx="333"
+                cy="341"
+                rx="300"
+                ry="225"
+                transform="rotate(-32 333 341)"
+                fill="url(#orbit-sweep)"
+                stroke="#fffffa"
+                stroke-opacity=".8"
+                stroke-width=".8"
               />
               <path
-                d="M260 65 426 186 363 382 157 382 94 186Z"
-                fill="#bddbee"
-                fill-opacity=".48"
-                stroke="#88abc5"
-                stroke-width="1"
-              />
-              <path
-                d="m260 65 0 175m166-54-166 54m103 142L260 240m-103 142 103-142M94 186l166 54"
+                d="M359 27C519 77 614 218 584 371C559 493 451 585 323 593"
                 fill="none"
-                stroke="#88abc5"
-                stroke-width="1"
+                stroke="#fffffc"
+                stroke-opacity=".65"
+                stroke-width=".8"
               />
               <circle
-                cx="260"
-                cy="240"
-                r="56"
-                fill="#ffffff"
-                stroke="#afcce2"
+                cx="360"
+                cy="315"
+                r="185"
+                fill="#f8f8e9"
+                fill-opacity=".15"
+                stroke="#969f70"
+                stroke-width="1.35"
               />
-              <svg
-                x="212"
-                y="192"
-                width="96"
-                height="96"
-                viewBox="48 156 377 369"
-                aria-hidden="true"
-              >
-                <image
-                  href="/brand/valorenz-logo.png"
-                  width="1920"
-                  height="649"
+              <path
+                d="M176 324A185 185 0 0 0 545 324"
+                fill="none"
+                stroke="#fffff9"
+                stroke-width="2"
+              />
+              <path
+                d="M360 130Q429 214 536 258Q491 353 469 465Q360 426 251 465Q232 351 184 258Q288 220 360 130Z"
+                fill="url(#orbit-mesh)"
+              />
+              <path d="M360 130 360 315 184 258Z" fill="url(#orbit-facet)" />
+              <path
+                d="M360 315 469 465 536 258Z"
+                fill="url(#orbit-facet)"
+                opacity=".65"
+              />
+              <path
+                d="M360 130 536 258 469 465 251 465 184 258Z"
+                fill="none"
+                stroke="#fffff4"
+                stroke-width="1.3"
+              />
+              <path
+                d="M360 130V315M536 258 360 315M469 465 360 315M251 465 360 315M184 258 360 315"
+                fill="none"
+                stroke="#f9fbe7"
+                stroke-opacity=".8"
+                stroke-width=".8"
+              />
+              <circle
+                cx="360"
+                cy="315"
+                r="87"
+                fill="#cad5a1"
+                fill-opacity=".3"
+                stroke="#c0cb98"
+                stroke-opacity=".5"
+                stroke-width=".7"
+              />
+              <g filter="url(#orbit-shadow)">
+                <circle
+                  cx="360"
+                  cy="315"
+                  r="60"
+                  fill="url(#orbit-core)"
+                  stroke="#fffffb"
+                  stroke-opacity=".9"
+                  stroke-width="1"
                 />
-              </svg>
-              <g fill="#163b58" stroke="#f0f6fb" stroke-width="6">
-                <circle cx="260" cy="65" r="8" />
-                <circle cx="426" cy="186" r="8" />
-                <circle cx="363" cy="382" r="8" />
-                <circle cx="157" cy="382" r="8" />
-                <circle cx="94" cy="186" r="8" />
+                <svg
+                  x="303"
+                  y="258"
+                  width="114"
+                  height="114"
+                  viewBox="48 156 377 369"
+                >
+                  <image
+                    href="/brand/valorenz-logo.png"
+                    width="1920"
+                    height="649"
+                  />
+                </svg>
+              </g>
+              <g fill="#06453f" stroke="#f5f6e9" stroke-width="4.5">
+                <circle cx="360" cy="130" r="7.5" />
+                <circle cx="536" cy="258" r="7.5" />
+                <circle cx="469" cy="465" r="7.5" />
+                <circle cx="251" cy="465" r="7.5" />
+                <circle cx="184" cy="258" r="7.5" />
               </g>
               <g
-                fill="#163b58"
-                font-size="12"
-                font-weight="650"
-                letter-spacing="1.2"
+                fill="#0c3938"
+                font-size="17"
+                font-weight="750"
+                letter-spacing="1.8"
               >
-                <text x="260" y="40" text-anchor="middle">MERCADO</text>
-                <text x="418" y="158" text-anchor="middle">MARKETING</text>
-                <text x="382" y="413" text-anchor="middle">VENDAS</text>
-                <text x="142" y="413" text-anchor="middle">RELACIONAMENTO</text>
-                <text x="88" y="158" text-anchor="middle">DADOS</text>
+                <text x="360" y="103" text-anchor="middle">MERCADO</text>
+                <text x="550" y="237">MARKETING</text>
+                <text x="484" y="504">VENDAS</text>
+                <text x="89" y="504">RELACIONAMENTO</text>
+                <text x="179" y="237" text-anchor="end">DADOS</text>
               </g>
             </svg>
-            <div class="art-caption">
-              <span class="caption-cross">+</span>
-              <p>
-                O seu negócio.<br /><strong>Uma perspectiva completa.</strong>
-              </p>
-              <span class="art-coordinate">ESTRATÉGIA<br />QUE CONECTA</span>
-            </div>
           </div>
         </div>
         <div class="container trust-strip">
-          <p>
-            Repertório que dá<br /><strong>consistência às decisões.</strong>
-          </p>
-          <div>
+          <div class="trust-experience">
             <strong>20<span>+</span></strong
-            ><span>Anos de experiência<br />em marketing e negócios</span>
+            ><span>anos de experiência</span>
           </div>
-          <div>
-            <strong>B2B</strong
-            ><span>Vivência industrial<br />e em produtos técnicos</span>
+          <div class="trust-b2b" aria-label="Foco em negócios B2B">
+            <strong>B2B</strong>
           </div>
-          <div>
+          <div class="trust-international">
             <svg class="icon"><use href="#i-globe" /></svg
             ><span
               >Visão internacional.<br /><strong
