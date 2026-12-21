@@ -3,6 +3,7 @@ import "./hero.css";
 import "./challenges.css";
 import "./portraits.css";
 import "./approach.css";
+import "./solutions.css";
 
 type AnalyticsEvent = Record<string, string | number | boolean>;
 declare global {

@@ -882,12 +882,64 @@
         </div>
       </section>
 
-      <section class="section solutions" id="solucoes">
+      <section
+        class="section solutions"
+        id="solucoes"
+        aria-labelledby="solutions-title"
+      >
+        <svg
+          class="solutions-art"
+          viewBox="0 0 1536 1024"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <defs>
+            <linearGradient
+              id="solutions-corner-blue"
+              x1="0"
+              y1="0"
+              x2="1"
+              y2="1"
+            >
+              <stop stop-color="#a8cde1" stop-opacity=".18" />
+              <stop offset="1" stop-color="#3d8db9" stop-opacity=".25" />
+            </linearGradient>
+            <linearGradient
+              id="solutions-corner-light"
+              x1="0"
+              y1="0"
+              x2="1"
+              y2="1"
+            >
+              <stop stop-color="#6da8cb" stop-opacity=".15" />
+              <stop offset="1" stop-color="#bdd9e8" stop-opacity=".28" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M1278-12C1383 49 1467 111 1546 208V-12Z"
+            fill="url(#solutions-corner-light)"
+          />
+          <path
+            d="M1418-12C1454 43 1519 98 1546 105V-12Z"
+            fill="url(#solutions-corner-blue)"
+          />
+          <path
+            d="M-12 832C74 902 100 978 105 1036H-12Z"
+            fill="url(#solutions-corner-light)"
+          />
+          <path
+            d="M-12 939C99 1002 154 1025 222 1036H-12Z"
+            fill="url(#solutions-corner-blue)"
+          />
+        </svg>
         <div class="container">
           <div class="section-heading" data-reveal>
             <div>
               <p class="eyebrow">Como podemos ajudar</p>
-              <h2>Estratégia para cada<br /><em>momento do negócio.</em></h2>
+              <h2 id="solutions-title">
+                Estratégia para cada<br /><em>momento do negócio.</em>
+              </h2>
             </div>
             <p>
               Quatro frentes de atuação, com escopo construído a partir dos seus
@@ -897,10 +949,12 @@
           <div class="solutions-grid">
             <article class="solution-card solution-featured" data-reveal>
               <div class="card-top">
-                <svg class="service-icon"><use href="#i-target" /></svg
-                ><span class="card-tag">Um bom ponto de partida</span>
+                <svg class="service-icon" aria-hidden="true" focusable="false">
+                  <use href="#i-target" />
+                </svg>
+                <span class="card-index">01 / DIAGNÓSTICO</span>
+                <span class="card-tag">Um bom ponto de partida</span>
               </div>
-              <span class="card-index">01 / DIAGNÓSTICO</span>
               <h3>Diagnóstico e estratégia<br />de crescimento B2B</h3>
               <p>Para entender os gargalos e decidir onde agir primeiro.</p>
               <ul>
@@ -925,10 +979,11 @@
             </article>
             <article class="solution-card" data-reveal>
               <div class="card-top">
-                <svg class="service-icon"><use href="#i-market" /></svg
-                ><span class="card-number">02</span>
+                <svg class="service-icon" aria-hidden="true" focusable="false">
+                  <use href="#i-market" />
+                </svg>
+                <span class="card-index">02 / INTELIGÊNCIA DE MERCADO</span>
               </div>
-              <span class="card-index">02 / INTELIGÊNCIA DE MERCADO</span>
               <h3>Encontre os próximos<br />caminhos de crescimento.</h3>
               <p>Para decidir em quais mercados e oportunidades investir.</p>
               <ul>
@@ -953,11 +1008,12 @@
             </article>
             <article class="solution-card" data-reveal>
               <div class="card-top">
-                <svg class="service-icon"><use href="#i-network" /></svg
-                ><span class="card-number">03</span>
+                <svg class="service-icon" aria-hidden="true" focusable="false">
+                  <use href="#i-network" />
+                </svg>
+                <span class="card-index">03 / ASSESSORIA E GOVERNANÇA</span>
               </div>
-              <span class="card-index">03 / ASSESSORIA E GOVERNANÇA</span>
-              <h3>Uma visão sênior<br />ao lado da sua gestão.</h3>
+              <h3>Uma visão sênior ao lado da sua gestão.</h3>
               <p>Para manter marketing, vendas e parceiros na mesma direção.</p>
               <ul>
                 <li>Alinhamento entre áreas e parceiros</li>
@@ -981,11 +1037,12 @@
             </article>
             <article class="solution-card" data-reveal>
               <div class="card-top">
-                <svg class="service-icon"><use href="#i-globe" /></svg
-                ><span class="card-number">04</span>
+                <svg class="service-icon" aria-hidden="true" focusable="false">
+                  <use href="#i-globe" />
+                </svg>
+                <span class="card-index">04 / EXPANSÃO INTERNACIONAL</span>
               </div>
-              <span class="card-index">04 / EXPANSÃO INTERNACIONAL</span>
-              <h3>Conhecimento local.<br />Perspectiva internacional.</h3>
+              <h3>Conhecimento local. Perspectiva internacional.</h3>
               <p>
                 Para empresas estrangeiras que querem entrar ou expandir no
                 Brasil.
