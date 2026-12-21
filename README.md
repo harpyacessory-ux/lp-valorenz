@@ -39,6 +39,8 @@ A primeira dobra segue a composição da referência visual enviada, com fundo c
 
 A seção “O ponto de partida” usa composição editorial ampliada, fundo claro com formas arquitetônicas translúcidas em azul e destaque no desafio aberto. Os itens usam o acordeão nativo do navegador. Os estilos estão em `src/challenges.css`.
 
+A seção “Nossa abordagem” segue a referência enviada, com fundo azul-escuro, curvas fluidas, tipografia ampliada e cinco etapas conectadas por uma linha em ciano. A jornada se organiza na vertical em telas menores. Os estilos estão em `src/approach.css`.
+
 As fotografias profissionais da fundadora foram fornecidas pelo usuário. `SSF_2528-2 (1).jpg` (sorrindo, de blazer branco e blusa azul) aparece na biografia e no retrato do topo; `SSF_1955-2 (1).jpg` (sorrindo, de roupa preta) aparece no contato. São versões WebP em `public/images`, com enquadramento e compressão para a web, sem retoque ou alteração da aparência. Os originais permanecem na pasta fornecida, fora do repositório. Os estilos de enquadramento estão em `src/portraits.css`.
 
 As recomendações são acessadas diretamente na fonte pública do LinkedIn. Não foram republicados depoimentos, logotipos de clientes ou o indicador de ROI sem validação. A experiência internacional é descrita sem promessa de resultado ou declaração de projeto concluído. Credenciais e histórico vêm do briefing fornecido.

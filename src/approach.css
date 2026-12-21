@@ -1,0 +1,390 @@
+/* Connected journey on a dark blue, flowing editorial background. */
+.approach {
+  --journey-node: 76px;
+  --journey-gap: 36px;
+  --approach-light: #50d4eb;
+  position: relative;
+  isolation: isolate;
+  min-height: 818px;
+  padding: 66px 0 130px;
+  color: #f7fbfd;
+  background:
+    radial-gradient(ellipse at 20% 44%, #05485d72 0%, transparent 62%),
+    linear-gradient(120deg, #022f43 0%, #012535 72%, #012b3d 100%);
+}
+
+.approach-art {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.approach > .container {
+  width: min(1596px, calc(100% - 96px));
+}
+
+.approach .section-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 120px;
+  align-items: end;
+  margin-bottom: 0;
+}
+
+.approach .eyebrow {
+  gap: 26px;
+  margin-bottom: 22px;
+  color: #f7fbfd;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  line-height: 1.6;
+}
+
+.approach .eyebrow::after {
+  content: "";
+  width: 74px;
+  height: 2px;
+  background: var(--approach-light);
+}
+
+.approach .section-heading h2 {
+  font-size: clamp(46px, 4.17vw, 80px);
+  font-weight: 550;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.approach .section-heading h2 em {
+  color: #b0dfff;
+  font-size: 1.12em;
+  letter-spacing: -0.025em;
+}
+
+.approach .section-heading > p {
+  width: calc(100% + 44px);
+  max-width: none;
+  margin-bottom: 32px;
+  padding: 0 0 0 38px;
+  border-left: 2px solid var(--approach-light);
+  color: #f0f8fc;
+  font-size: 24px;
+  line-height: 1.52;
+}
+
+.approach .journey {
+  width: calc(100% + 80px);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--journey-gap);
+  margin-top: 48px;
+}
+
+.approach .journey li {
+  position: relative;
+  padding-top: 0;
+}
+
+.approach .journey-number {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--journey-node);
+  height: var(--journey-node);
+  margin: 0 0 25px 20px;
+  border: 2px solid var(--approach-light);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #064359 0%, #012b3d 100%);
+  box-shadow:
+    0 0 24px #30c1e91a,
+    inset 0 0 20px #32aaca0d;
+  color: #f7fbfd;
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1;
+  z-index: 1;
+}
+
+.approach .journey li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: calc(var(--journey-node) / 2);
+  left: calc(20px + var(--journey-node));
+  width: calc(100% + var(--journey-gap) - var(--journey-node));
+  height: 2px;
+  border: 0;
+  background: var(--approach-light);
+  box-shadow: 0 0 10px #48d3ed33;
+}
+
+.approach .journey h3 {
+  margin: 0 0 12px;
+  color: #f7fbfd;
+  font-size: 32px;
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.approach .journey p {
+  margin: 0;
+  color: #ecf6fb;
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.approach .approach-note {
+  gap: 30px;
+  align-items: center;
+  margin-top: 58px;
+  padding-top: 32px;
+  border-top: 1px solid #46c5e27d;
+  color: #f0f8fc;
+  font-size: 22px;
+}
+
+.approach .approach-note strong {
+  color: #fff;
+  font-weight: 750;
+}
+
+.approach .small-cross {
+  width: 34px;
+  flex-shrink: 0;
+  color: var(--approach-light);
+  font-size: 42px;
+  font-weight: 300;
+  line-height: 1;
+}
+
+@media (max-width: 1740px) {
+  .approach {
+    --journey-node: 64px;
+    --journey-gap: 28px;
+    min-height: 720px;
+    padding: 78px 0 100px;
+  }
+  .approach .section-heading {
+    gap: 70px;
+  }
+  .approach .section-heading h2 {
+    font-size: clamp(44px, 4.2vw, 64px);
+  }
+  .approach .eyebrow {
+    font-size: 14px;
+    gap: 22px;
+  }
+  .approach .section-heading > p {
+    width: 100%;
+    font-size: 20px;
+    padding-left: 27px;
+    margin-bottom: 12px;
+  }
+  .approach .journey {
+    width: 100%;
+    margin-top: 56px;
+  }
+  .approach .journey h3 {
+    font-size: 26px;
+  }
+  .approach .journey p {
+    font-size: 19px;
+    line-height: 1.5;
+  }
+  .approach .journey-number {
+    font-size: 23px;
+    margin-left: 10px;
+  }
+  .approach .journey li:not(:last-child)::after {
+    left: calc(10px + var(--journey-node));
+  }
+  .approach .approach-note {
+    margin-top: 48px;
+    padding-top: 28px;
+    font-size: 18px;
+    gap: 22px;
+  }
+}
+
+@media (max-width: 1150px) {
+  .approach {
+    --journey-node: 54px;
+    --journey-gap: 22px;
+    min-height: 0;
+    padding: 75px 0 85px;
+  }
+  .approach > .container {
+    width: calc(100% - 64px);
+  }
+  .approach .section-heading {
+    gap: 45px;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  }
+  .approach .eyebrow {
+    font-size: 12px;
+  }
+  .approach .section-heading h2 {
+    font-size: 46px;
+  }
+  .approach .section-heading > p {
+    font-size: 17px;
+    padding-left: 23px;
+  }
+  .approach .journey h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  .approach .journey p {
+    font-size: 16px;
+  }
+  .approach .journey-number {
+    font-size: 20px;
+    margin-bottom: 22px;
+  }
+  .approach .approach-note {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 900px) {
+  .approach {
+    --journey-node: 62px;
+  }
+  .approach .section-heading {
+    display: block;
+  }
+  .approach .section-heading h2 {
+    font-size: 50px;
+  }
+  .approach .section-heading > p {
+    max-width: 620px;
+    margin: 30px 0 0;
+    padding-left: 22px;
+    font-size: 18px;
+  }
+  .approach .journey {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 45px;
+  }
+  .approach .journey li {
+    display: block;
+    min-height: 127px;
+    padding: 0 0 32px 90px;
+  }
+  .approach .journey li:last-child {
+    min-height: 95px;
+    padding-bottom: 0;
+  }
+  .approach .journey-number {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 0;
+    font-size: 22px;
+  }
+  .approach .journey li:not(:last-child)::after {
+    top: var(--journey-node);
+    left: calc(var(--journey-node) / 2);
+    width: 2px;
+    height: calc(100% - var(--journey-node));
+    border: 0;
+  }
+  .approach .journey h3 {
+    padding-top: 5px;
+    margin: 0 0 8px;
+    font-size: 24px;
+  }
+  .approach .journey p {
+    font-size: 17px;
+  }
+  .approach .approach-note {
+    margin-top: 33px;
+    font-size: 16px;
+    align-items: start;
+  }
+  .approach-art {
+    opacity: 0.65;
+  }
+}
+
+@media (max-width: 680px) {
+  .approach {
+    --journey-node: 54px;
+    padding: 58px 0 75px;
+  }
+  .approach > .container {
+    width: calc(100% - 40px);
+  }
+  .approach .eyebrow {
+    font-size: 11px;
+    margin-bottom: 24px;
+    gap: 20px;
+  }
+  .approach .eyebrow::after {
+    width: 60px;
+  }
+  .approach .section-heading h2 {
+    font-size: clamp(34px, 8.7vw, 48px);
+    line-height: 1.1;
+  }
+  .approach .section-heading h2 em {
+    font-size: 1.1em;
+  }
+  .approach .section-heading > p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-top: 27px;
+    padding-left: 17px;
+  }
+  .approach .journey {
+    margin-top: 39px;
+  }
+  .approach .journey li {
+    min-height: 121px;
+    padding-left: 77px;
+    padding-bottom: 29px;
+  }
+  .approach .journey-number {
+    font-size: 20px;
+  }
+  .approach .journey h3 {
+    font-size: 22px;
+    padding-top: 3px;
+    margin-bottom: 8px;
+  }
+  .approach .journey p {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  .approach .approach-note {
+    gap: 14px;
+    margin-top: 28px;
+    padding-top: 24px;
+    font-size: 15px;
+  }
+  .approach .small-cross {
+    width: 25px;
+    font-size: 34px;
+  }
+  .approach-art {
+    opacity: 0.5;
+  }
+}
+
+@media (max-width: 380px) {
+  .approach > .container {
+    width: calc(100% - 32px);
+  }
+  .approach .section-heading h2 {
+    font-size: 31px;
+  }
+  .approach .journey h3 {
+    font-size: 20px;
+  }
+  .approach .journey p {
+    font-size: 15px;
+  }
+}
