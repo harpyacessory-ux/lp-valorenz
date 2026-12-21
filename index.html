@@ -1333,20 +1333,51 @@
         </div>
       </section>
 
-      <section class="recommendations">
+      <section
+        class="recommendations"
+        id="recomendacoes"
+        aria-labelledby="recommendations-title"
+      >
         <div class="container recommendations-inner" data-reveal>
-          <span class="quote-mark" aria-hidden="true">“</span>
-          <div>
+          <svg
+            class="quote-mark"
+            viewBox="0 0 150 120"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <defs>
+              <linearGradient
+                id="recommendations-quote-blue"
+                x1="0"
+                y1="0"
+                x2="0.5"
+                y2="1"
+              >
+                <stop stop-color="#075173" />
+                <stop offset="1" stop-color="#83bfd9" />
+              </linearGradient>
+            </defs>
+            <g fill="url(#recommendations-quote-blue)">
+              <path
+                d="M64 3C35 14 13 38 6 66C-2 96 11 112 31 112C49 112 58 100 57 84C56 69 44 62 30 63C34 41 44 23 67 11Z"
+              />
+              <path
+                d="M64 3C35 14 13 38 6 66C-2 96 11 112 31 112C49 112 58 100 57 84C56 69 44 62 30 63C34 41 44 23 67 11Z"
+                transform="translate(76)"
+              />
+            </g>
+          </svg>
+          <div class="recommendations-copy">
             <p class="eyebrow">Relações que constroem confiança</p>
-            <h2>
-              Uma trajetória também se reconhece<br />nas pessoas que caminham
-              com ela.
+            <h2 id="recommendations-title">
+              Uma trajetória também se reconhece
+              <em>nas pessoas que caminham com ela.</em>
             </h2>
-            <p>
-              Conheça as recomendações profissionais recebidas por Daniela em
-              seu perfil no LinkedIn.
-            </p>
           </div>
+          <p class="recommendations-description">
+            Conheça as recomendações profissionais recebidas por Daniela em seu
+            perfil no LinkedIn.
+          </p>
           <a
             class="button button-outline"
             href="https://www.linkedin.com/in/danielagarciab2b/#recommendations"

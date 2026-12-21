@@ -7,6 +7,7 @@ import "./solutions.css";
 import "./process.css";
 import "./founder.css";
 import "./international.css";
+import "./recommendations.css";
 
 type AnalyticsEvent = Record<string, string | number | boolean>;
 declare global {
