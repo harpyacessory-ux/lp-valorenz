@@ -33,7 +33,9 @@ O formulário valida os campos e prepara uma mensagem para o WhatsApp. **O visit
 
 ## Decisões editoriais
 
-O PDF não traz logotipo, cores oficiais ou fotografia da fundadora. A versão inicial usa apresentação tipográfica própria, paleta verde-petróleo/oliva e um monograma editorial. Substitua pelos arquivos oficiais quando disponibilizados. Não há foto fictícia de Daniela nem imagem de banco apresentada como sendo dela.
+O logotipo oficial fornecido está em `public/brand/valorenz-logo.png`, preservado sem alterações. Cabeçalho, rodapé, política de privacidade, diagrama, favicon e imagem de compartilhamento utilizam essa identidade. A paleta parte do azul `#024F86` do arquivo, com fundos em azul-claro e branco. As janelas SVG enquadram as margens transparentes do original sem distorcer a marca.
+
+A fotografia da fundadora ainda não foi fornecida; o bloco de Daniela usa um monograma editorial. Não há foto fictícia nem imagem de banco apresentada como sendo dela.
 
 As recomendações são acessadas diretamente na fonte pública do LinkedIn. Não foram republicados depoimentos, logotipos de clientes ou o indicador de ROI sem validação. A experiência internacional é descrita sem promessa de resultado ou declaração de projeto concluído. Credenciais e histórico vêm do briefing fornecido.
 
