@@ -1,4 +1,15 @@
-# Globo da seção internacional
+# Imagens da seção internacional
+
+## Globo atual, fornecido pelo cliente
+
+Fonte: `Globo translúcido destacando o Brasil.png`, enviada pelo cliente em 21 de dezembro de 2026. A imagem foi apenas redimensionada e comprimida para a web, preservando as cores, a composição e o fundo transparente originais.
+
+- `public/images/globo-brasil-640.webp` (640 × 588 px)
+- `public/images/globo-brasil-960.webp` (960 × 882 px)
+
+## Versão anterior
+
+A geração abaixo foi substituída pela imagem enviada pelo cliente. Os arquivos anteriores não são mais usados na página.
 
 Criado com a ferramenta integrada **imagegen** em 21 de dezembro de 2026. Arte ilustrativa para a landing page, com fundo transparente preservado. Os arquivos WebP são versões redimensionadas e comprimidas da geração selecionada.
 

@@ -95,6 +95,8 @@
 
 .international-visual {
   position: relative;
+  display: grid;
+  place-items: center;
   align-self: center;
   width: 100%;
   aspect-ratio: 1;
@@ -118,7 +120,7 @@
   display: block;
   width: 100%;
   height: auto;
-  opacity: 0.88;
+  opacity: 1;
 }
 
 .international .international-panel {
