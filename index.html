@@ -1389,21 +1389,66 @@
         </div>
       </section>
 
-      <section class="section faq" id="perguntas">
+      <section class="section faq" id="perguntas" aria-labelledby="faq-title">
         <div class="container split-section">
           <div class="section-intro" data-reveal>
             <p class="eyebrow">Perguntas frequentes</p>
-            <h2>Antes da<br /><em>primeira conversa.</em></h2>
+            <h2 id="faq-title">Antes da <em>primeira conversa.</em></h2>
             <p>
               Entenda como a Valorenz pode fazer parte do próximo momento da sua
               empresa.
             </p>
+            <svg
+              class="faq-conversation"
+              viewBox="0 0 300 200"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <defs>
+                <linearGradient
+                  id="faq-bubble-light"
+                  x1="0"
+                  y1="0"
+                  x2="1"
+                  y2="1"
+                >
+                  <stop stop-color="#eaf5fa" stop-opacity=".35" />
+                  <stop offset="1" stop-color="#c9e5f2" stop-opacity=".7" />
+                </linearGradient>
+                <linearGradient
+                  id="faq-bubble-blue"
+                  x1="0"
+                  y1="0"
+                  x2="1"
+                  y2="1"
+                >
+                  <stop stop-color="#b5ddeb" stop-opacity=".65" />
+                  <stop offset="1" stop-color="#edf7fb" stop-opacity=".35" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M43 10H146C166 10 180 26 180 46V86C180 105 166 120 146 120H65L32 151V119C15 114 6 103 6 84V47C6 26 21 10 43 10Z"
+                fill="url(#faq-bubble-light)"
+                stroke="#0a5274"
+                stroke-width="2.4"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M145 61H245C268 61 285 78 285 99V134C285 153 276 168 259 173V199L225 173H145C123 173 106 157 106 135V100C106 78 122 61 145 61Z"
+                fill="url(#faq-bubble-blue)"
+                stroke="#91c4db"
+                stroke-width="2.2"
+                stroke-linejoin="round"
+              />
+            </svg>
           </div>
           <div class="faq-list" data-reveal>
             <details>
               <summary>
                 <h3>O que faz a Valorenz?</h3>
-                <svg class="icon"><use href="#i-plus" /></svg>
+                <svg class="icon" aria-hidden="true" focusable="false">
+                  <use href="#i-plus" />
+                </svg>
               </summary>
               <p>
                 A Valorenz é uma consultoria de estratégia e inteligência de
@@ -1415,7 +1460,9 @@
             <details>
               <summary>
                 <h3>Quando contratar inteligência de mercado?</h3>
-                <svg class="icon"><use href="#i-plus" /></svg>
+                <svg class="icon" aria-hidden="true" focusable="false">
+                  <use href="#i-plus" />
+                </svg>
               </summary>
               <p>
                 Quando a empresa precisa avaliar novos segmentos, aplicações,
@@ -1427,7 +1474,9 @@
             <details>
               <summary>
                 <h3>Como funciona o diagnóstico de crescimento?</h3>
-                <svg class="icon"><use href="#i-plus" /></svg>
+                <svg class="icon" aria-hidden="true" focusable="false">
+                  <use href="#i-plus" />
+                </svg>
               </summary>
               <p>
                 Começa pelo entendimento dos objetivos e pelo levantamento de
@@ -1440,7 +1489,9 @@
             <details>
               <summary>
                 <h3>A Valorenz executa campanhas e gerencia vendas?</h3>
-                <svg class="icon"><use href="#i-plus" /></svg>
+                <svg class="icon" aria-hidden="true" focusable="false">
+                  <use href="#i-plus" />
+                </svg>
               </summary>
               <p>
                 A atuação é de análise, orientação estratégica e governança. O
@@ -1453,7 +1504,9 @@
             <details>
               <summary>
                 <h3>Como é o apoio a empresas estrangeiras?</h3>
-                <svg class="icon"><use href="#i-plus" /></svg>
+                <svg class="icon" aria-hidden="true" focusable="false">
+                  <use href="#i-plus" />
+                </svg>
               </summary>
               <p>
                 Com leitura do mercado brasileiro, análise de públicos e canais,
@@ -1465,7 +1518,9 @@
             <details>
               <summary>
                 <h3>É possível ter acompanhamento recorrente?</h3>
-                <svg class="icon"><use href="#i-plus" /></svg>
+                <svg class="icon" aria-hidden="true" focusable="false">
+                  <use href="#i-plus" />
+                </svg>
               </summary>
               <p>
                 Sim. A assessoria estratégica pode incluir encontros periódicos,
