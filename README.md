@@ -37,6 +37,8 @@ O logotipo oficial fornecido está em `public/brand/valorenz-logo.png`, preserva
 
 A primeira dobra segue a composição da referência visual enviada, com fundo claro e tons de azul alinhados ao logotipo oficial. O diagrama possui camadas translúcidas em movimento e um ponto que percorre a órbita; textos e logo permanecem estáticos. O visitante pode pausar a animação. O movimento respeita `prefers-reduced-motion` e pausa quando o trecho sai da tela ou a aba fica oculta. Os estilos estão em `src/hero.css`.
 
+A seção “O ponto de partida” usa composição editorial ampliada, fundo claro com formas arquitetônicas translúcidas em azul e destaque no desafio aberto. Os itens usam o acordeão nativo do navegador. Os estilos estão em `src/challenges.css`.
+
 A fotografia da fundadora ainda não foi fornecida; o bloco de Daniela usa um monograma editorial. Não há foto fictícia nem imagem de banco apresentada como sendo dela.
 
 As recomendações são acessadas diretamente na fonte pública do LinkedIn. Não foram republicados depoimentos, logotipos de clientes ou o indicador de ROI sem validação. A experiência internacional é descrita sem promessa de resultado ou declaração de projeto concluído. Credenciais e histórico vêm do briefing fornecido.

@@ -535,11 +535,113 @@
         </div>
       </section>
 
-      <section class="section challenges" id="desafios">
+      <section
+        class="section challenges"
+        id="desafios"
+        aria-labelledby="challenges-title"
+      >
+        <svg
+          class="challenges-art"
+          viewBox="0 0 1920 818"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <defs>
+            <linearGradient id="challenge-curve" x1="0" y1="1" x2="1" y2="0">
+              <stop stop-color="#8bbbd3" stop-opacity="0" />
+              <stop offset=".5" stop-color="#347fa8" stop-opacity=".75" />
+              <stop offset="1" stop-color="#9cc4dc" stop-opacity=".6" />
+            </linearGradient>
+            <linearGradient
+              id="challenge-glass-back"
+              x1="0"
+              y1="0"
+              x2="1"
+              y2="1"
+            >
+              <stop stop-color="#c8dce8" stop-opacity=".08" />
+              <stop offset=".6" stop-color="#9bc6df" stop-opacity=".28" />
+              <stop offset="1" stop-color="#4384ac" stop-opacity=".34" />
+            </linearGradient>
+            <linearGradient
+              id="challenge-glass-front"
+              x1="0"
+              y1=".2"
+              x2="1"
+              y2=".9"
+            >
+              <stop stop-color="#c0dbe9" stop-opacity=".15" />
+              <stop offset=".6" stop-color="#3681b1" stop-opacity=".4" />
+              <stop offset="1" stop-color="#0d5d8d" stop-opacity=".55" />
+            </linearGradient>
+            <linearGradient id="challenge-floor" x1=".1" y1=".4" x2="1" y2=".6">
+              <stop stop-color="#498cba" stop-opacity=".48" />
+              <stop offset=".48" stop-color="#91bdd6" stop-opacity=".28" />
+              <stop offset="1" stop-color="#dce9f2" stop-opacity=".05" />
+            </linearGradient>
+            <linearGradient
+              id="challenge-floor-deep"
+              x1=".05"
+              y1=".1"
+              x2=".8"
+              y2="1"
+            >
+              <stop stop-color="#12618c" stop-opacity=".68" />
+              <stop offset=".55" stop-color="#3e8bb7" stop-opacity=".46" />
+              <stop offset="1" stop-color="#87b7d1" stop-opacity=".19" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M1370 138C1572-2 1777-34 1920 75"
+            fill="none"
+            stroke="url(#challenge-curve)"
+            stroke-width="2.3"
+          />
+          <g class="challenge-architecture">
+            <path
+              d="M-10 241 108 337V790L-10 818Z"
+              fill="url(#challenge-glass-back)"
+              stroke="#3f83aa"
+              stroke-opacity=".6"
+              stroke-width="1.1"
+            />
+            <path
+              d="m74 384 97 79v300L74 818Z"
+              fill="url(#challenge-glass-back)"
+              stroke="#498bb1"
+              stroke-opacity=".56"
+              stroke-width="1"
+            />
+            <path
+              d="M-10 439 129 531V818H-10Z"
+              fill="url(#challenge-glass-front)"
+              stroke="#498bb1"
+              stroke-opacity=".5"
+              stroke-width="1"
+            />
+            <path d="M106 676 1494 818H454Z" fill="url(#challenge-floor)" />
+            <path
+              d="M0 747 310 700 661 818H0Z"
+              fill="url(#challenge-floor-deep)"
+            />
+            <path
+              d="M106 676 661 818H190Z"
+              fill="url(#challenge-floor-deep)"
+              opacity=".75"
+            />
+            <path
+              d="M106 676 1494 818"
+              fill="none"
+              stroke="#79abc8"
+              stroke-opacity=".25"
+            />
+          </g>
+        </svg>
         <div class="container split-section">
           <div class="section-intro" data-reveal>
             <p class="eyebrow">O ponto de partida</p>
-            <h2>
+            <h2 id="challenges-title">
               Crescer exige<br />uma perspectiva<br /><em>mais clara.</em>
             </h2>
             <p>
@@ -547,12 +649,12 @@
               a enxergar oportunidades e a colocar os esforços na direção certa.
             </p>
             <a class="text-link" href="#contato"
-              >Vamos entender o seu cenário
+              ><span>Vamos entender o seu cenário</span>
               <svg class="icon"><use href="#i-up-right" /></svg
             ></a>
           </div>
           <div class="challenge-list" data-reveal>
-            <details open>
+            <details name="business-challenges" open>
               <summary>
                 <span class="item-number">01</span>
                 <h3>Novos mercados, muitas possibilidades.</h3>
@@ -563,7 +665,7 @@
                 potencial — e entender quais fazem sentido para a sua empresa.
               </p>
             </details>
-            <details>
+            <details name="business-challenges">
               <summary>
                 <span class="item-number">02</span>
                 <h3>Marketing sem visibilidade comercial.</h3>
@@ -574,7 +676,7 @@
                 demanda, à qualificação e às oportunidades de venda.
               </p>
             </details>
-            <details>
+            <details name="business-challenges">
               <summary>
                 <span class="item-number">03</span>
                 <h3>Áreas que precisam caminhar juntas.</h3>
@@ -585,7 +687,7 @@
                 objetivos, critérios e prioridades compartilhados.
               </p>
             </details>
-            <details>
+            <details name="business-challenges">
               <summary>
                 <span class="item-number">04</span>
                 <h3>Dados disponíveis, decisões dispersas.</h3>
@@ -596,7 +698,7 @@
                 dos gargalos e das oportunidades do negócio.
               </p>
             </details>
-            <details>
+            <details name="business-challenges">
               <summary>
                 <span class="item-number">05</span>
                 <h3>Muitas iniciativas. Pouca prioridade.</h3>

@@ -1,5 +1,6 @@
 import "./styles.css";
 import "./hero.css";
+import "./challenges.css";
 
 type AnalyticsEvent = Record<string, string | number | boolean>;
 declare global {
