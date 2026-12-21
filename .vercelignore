@@ -1,0 +1,6 @@
+.git/
+tests/
+test-results/
+playwright-report/
+README.md
+.env.example
