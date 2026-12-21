@@ -9,6 +9,7 @@ import "./founder.css";
 import "./international.css";
 import "./recommendations.css";
 import "./faq.css";
+import "./contact.css";
 
 type AnalyticsEvent = Record<string, string | number | boolean>;
 declare global {
